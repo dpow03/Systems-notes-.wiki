@@ -1,0 +1,5 @@
+Welcome to the Systems-notes- wiki!
+Week one: Week one: In the magical boxes that we call computers, it too speaks a language that we humans can’t hear, but can calculate. I'm talking about binary. Binary is a language that is mainly composed of ones and zeros that is used to store and take in information on a computer. But before we can understand binary, we need to understand number systems. A base is a way that systems use to represent numbers. We have base 2 which is used to represent any number using the digits 0 and 1. Base eight which is used to represent any number using the digits 0-8, base 10 which is used to represent any number using 0-9, and base 16 which is used to represent 10 digits using 6 characters 0-9 A,B,C,D,E,F. In binary make sure that the right digit is 0 and then keep adding to the left. Do this until you have your desired number. For base 8 eight, you use 8 digits but once it hits 7 it goes to 10. In base 16 you go one through nine and then go to alphabetical characters. 
+
+
+
